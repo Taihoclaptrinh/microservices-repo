@@ -9,10 +9,10 @@
 .terraform/*
 .venv/
 .vs/
-.vscode/
 *.iml
 *.ipr
 *.iws
+temp_auto_push.bat
 *.pyc
 *.swp
 *.tfstate*
@@ -27,3 +27,6 @@ pkg/
 release/wi-kubernetes-manifests.yaml
 vendor/
 gha-creds-*.json
+config.bat
+.gitignore
+branch_structure.json
